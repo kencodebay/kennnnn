@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Question 3</title>
+        <meta charset="UTF-8">
+    </head>
+    <header>
+        <h1>Què thích đjt ai nhất?</h1>
+    </header>
+    <main>
+        <form>
+            <input type="text" name="hihi" id="answer">
+            <button type="button" onclick="checkAnswer()">Answer</button>
+        </form>
+        <div id="result"></div>
+        
+        <style>
+
+            #result{
+                
+                margin-top:20px;
+                font-size:24px;
+                font-weight:bold;
+            }
+
+        </style>
+        <script>
+
+        function checkAnswer(){
+
+            const answer = document.getElementById("answer").value;
+
+            const result = document.getElementById("result");
+
+            if(answer.toLowerCase() === "mẹ ;mía"){
+
+                result.innerHTML = "✅ Correct";
+
+            }else{
+
+                result.innerHTML = "❌ Wrong";
+
+            }
+
+        }
+
+        </script>
+    </main>
+</html>

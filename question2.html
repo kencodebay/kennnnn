@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Question 2</title>
+        <meta charset="UTF-8">
+    </head>
+    <header>
+        <h1>Què một ngày tắm mấy lần?</h1>
+    </header>
+    <main>
+        <form action="question3.html" meta="get">
+            <input type="radio" name="tắm" value="correct" id="0">
+            <label for="0">0</label><br>
+            <input type="radio" name="tắm" value="wrong" id="1">
+            <label for="1">1</label><br>
+            <input type="radio" name="tắm" value="wrong" id="2">
+            <label for="2">2</label><br>
+            <input type="radio" name="tắm" value="wrong" id="3">
+            <label for="3">3</label><br>
+            <input type="radio" name="tắm" value="wrong" id="4">
+            <label for="4">4</label><br>
+            <input type="radio" name="tắm" value="wrong" id="5">
+            <label for="5">5</label><br>
+            <input type="radio" name="tắm" value="wrong" id="6">
+            <label for="6">6</label><br>
+            <input type="radio" name="tắm" value="wrong" id="7">
+            <label for="7">7</label><br>
+            <input type="radio" name="tắm" value="wrong" id="8">
+            <label for="8">8</label><br>
+            <input type="radio" name="tắm" value="wrong" id="9">
+            <label for="9">9</label><br>
+            <input type="radio" name="tắm" value="wrong" id="10">
+            <label for="10">10</label><br>
+            <input type="radio" name="tắm" value="wrong" id="11">
+            <label for="11">11</label><br>
+            <input type="radio" name="tắm" value="wrong" id="12">
+            <label for="12">12</label><br>
+            
+            <button type="submit">NEXT</button>
+        </form>
+        <div id="correct" class="result">
+            ✅ Correct Answer<br>
+            <span style="font-size: 50px;">Đúng là thằng Thái sọ ở bẩn</span>
+        </div>
+        <div id="wrong" class="result">
+            ❌ Wrong Answer
+        </div>
+        <style>
+
+            .result{
+                display:none;
+                margin-top:20px;
+                font-size:24px;
+                font-weight:bold;
+            }
+
+        </style>
+        <script>
+
+            const radios = document.querySelectorAll('input[name="tắm"]');
+
+            radios.forEach(radio => {
+
+                radio.addEventListener("change", function() {
+
+                // Ẩn tất cả kết quả
+                    document.querySelectorAll(".result").forEach(item => {
+                    item.style.display = "none";
+                    });
+
+                // Hiện kết quả đúng/sai
+                    document.getElementById(this.value).style.display = "block";
+
+                });
+
+            });
+
+        </script>
+    </main>
+</html>

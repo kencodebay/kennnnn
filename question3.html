@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Question 3</title>
+        <meta charset="UTF-8">
+    </head>
+    <header>
+        <h1>Què một ngày lọ vào lúc nào?</h1>
+    </header>
+    <main>
+        <form action="question4.html" meta="get">
+            <input type="radio" name="lọ" value="wrong" id="a">
+            <label for="a">ຕອນເຊົ້າ</label><br>
+            <input type="radio" name="lọ" value="correct" id="b">
+            <label for="b">à tout moment</label><br>
+            <input type="radio" name="lọ" value="wrong" id="c">
+            <label for="c">al mediodía</label><br>
+            <input type="radio" name="lọ" value="wrong" id="d">
+            <label for="d">ในตอนเย็น</label><br>
+            <button type="submit">NEXT</button>
+        </form>
+        <div id="correct" class="result">
+            ✅ Correct Answer<br>
+            tạm dịch là<span style="font-size: 75px;color: blueviolet;">BẤT CỨ LÚC NÀO</span>
+        </div>
+        <div id="wrong" class="result">
+            ❌ Wrong Answer
+        </div>
+        <style>
+
+            .result{
+                display:none;
+                margin-top:20px;
+                font-size:24px;
+                font-weight:bold;
+            }
+
+        </style>
+        <script>
+
+            const radios = document.querySelectorAll('input[name="lọ"]');
+
+            radios.forEach(radio => {
+
+                radio.addEventListener("change", function() {
+
+                // Ẩn tất cả kết quả
+                    document.querySelectorAll(".result").forEach(item => {
+                    item.style.display = "none";
+                    });
+
+                // Hiện kết quả đúng/sai
+                    document.getElementById(this.value).style.display = "block";
+
+                });
+
+            });
+
+        </script>
+    </main>
+</html>
